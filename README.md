@@ -25,7 +25,7 @@ Atualmente estudando Python, HTML, CSS e JavaScript.
 
 ### 📈 Meu progresso no GitHub
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=dark)
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=Raul977-web&show_icons=true&theme=dark)
 
 ---
 
